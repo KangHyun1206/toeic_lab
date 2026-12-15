@@ -1,0 +1,1495 @@
+{
+ "_comment": "기능 검증용 예시 데이터 40개 (DAY 1~2). 실제 학습용 데이터가 아니며 is_sample로 구분됩니다. ETS 공식 빈출 순위가 아닙니다.",
+ "source": "예시 데이터 (기능 검증용)",
+ "words": [
+  {
+   "number": 1,
+   "word": "apply",
+   "phonetic": "/əˈplaɪ/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "지원하다, 적용하다",
+     "acceptedAnswers": [
+      "신청하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "apply for a job",
+     "meaning": "일자리에 지원하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "applicant",
+     "type": "derivative"
+    },
+    {
+     "word": "application",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "She applied for the marketing position.",
+     "translation": "그녀는 마케팅 직책에 지원했다."
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "word": "applicant",
+   "phonetic": "/ˈæplɪkənt/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "지원자",
+     "acceptedAnswers": [
+      "신청자"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "qualified applicant",
+     "meaning": "자격을 갖춘 지원자"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "apply",
+     "type": "derivative"
+    },
+    {
+     "word": "application",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "All applicants must submit a résumé.",
+     "translation": "모든 지원자는 이력서를 제출해야 한다."
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "word": "application",
+   "phonetic": "/ˌæplɪˈkeɪʃən/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "지원서, 신청",
+     "acceptedAnswers": [
+      "신청서",
+      "지원",
+      "적용"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "submit an application",
+     "meaning": "지원서를 제출하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "apply",
+     "type": "derivative"
+    },
+    {
+     "word": "applicant",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Please complete the application form.",
+     "translation": "신청서를 작성해 주십시오."
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "word": "qualify",
+   "phonetic": "/ˈkwɑːlɪfaɪ/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "자격을 갖추다",
+     "acceptedAnswers": [
+      "자격이 있다",
+      "자격을 얻다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "qualify for a position",
+     "meaning": "직책에 자격을 갖추다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "qualification",
+     "type": "derivative"
+    },
+    {
+     "word": "qualified",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "He qualifies for the management program.",
+     "translation": "그는 관리자 프로그램에 자격을 갖추고 있다."
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "word": "qualification",
+   "phonetic": "/ˌkwɑːlɪfɪˈkeɪʃən/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "자격, 자격 요건",
+     "acceptedAnswers": [
+      "자격요건",
+      "자격증"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "minimum qualifications",
+     "meaning": "최소 자격 요건"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "qualify",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Applicants must meet the minimum qualifications.",
+     "translation": "지원자는 최소 자격 요건을 충족해야 한다."
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "word": "candidate",
+   "phonetic": "/ˈkændɪdət/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "후보자, 지원자",
+     "acceptedAnswers": [
+      "후보"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "ideal candidate",
+     "meaning": "이상적인 후보자"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "applicant",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "We are looking for an ideal candidate.",
+     "translation": "우리는 이상적인 후보자를 찾고 있다."
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "word": "résumé",
+   "phonetic": "/ˈrezəmeɪ/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "이력서",
+     "acceptedAnswers": []
+    }
+   ],
+   "acceptedSpellings": [
+    "resume",
+    "resumé"
+   ],
+   "collocations": [
+    {
+     "phrase": "submit a résumé",
+     "meaning": "이력서를 제출하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "resume",
+     "type": "confusable"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Send your résumé by Friday.",
+     "translation": "금요일까지 이력서를 보내세요."
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "word": "hire",
+   "phonetic": "/haɪər/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "고용하다",
+     "acceptedAnswers": [
+      "채용하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "hire new staff",
+     "meaning": "새 직원을 고용하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "employ",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The company plans to hire ten new workers.",
+     "translation": "회사는 신규 직원 10명을 고용할 계획이다."
+    }
+   ]
+  },
+  {
+   "number": 9,
+   "word": "employ",
+   "phonetic": "/ɪmˈplɔɪ/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "고용하다",
+     "acceptedAnswers": [
+      "채용하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "employ a consultant",
+     "meaning": "컨설턴트를 고용하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "employee",
+     "type": "derivative"
+    },
+    {
+     "word": "employer",
+     "type": "derivative"
+    },
+    {
+     "word": "employment",
+     "type": "derivative"
+    },
+    {
+     "word": "hire",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The factory employs over 300 people.",
+     "translation": "그 공장은 300명 이상을 고용하고 있다."
+    }
+   ]
+  },
+  {
+   "number": 10,
+   "word": "employee",
+   "phonetic": "/ɪmˈplɔɪiː/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "직원, 종업원",
+     "acceptedAnswers": [
+      "사원",
+      "피고용인"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "full-time employee",
+     "meaning": "정규직 직원"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "employer",
+     "type": "confusable"
+    },
+    {
+     "word": "employ",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Every employee receives a parking pass.",
+     "translation": "모든 직원은 주차권을 받는다."
+    }
+   ]
+  },
+  {
+   "number": 11,
+   "word": "employer",
+   "phonetic": "/ɪmˈplɔɪər/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "고용주",
+     "acceptedAnswers": [
+      "사용자",
+      "고용 회사"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "equal opportunity employer",
+     "meaning": "기회 균등 고용주"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "employee",
+     "type": "confusable"
+    },
+    {
+     "word": "employ",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Your employer must provide safety training.",
+     "translation": "고용주는 안전 교육을 제공해야 한다."
+    }
+   ]
+  },
+  {
+   "number": 12,
+   "word": "employment",
+   "phonetic": "/ɪmˈplɔɪmənt/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "고용, 취업",
+     "acceptedAnswers": [
+      "일자리",
+      "채용"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "employment opportunity",
+     "meaning": "고용 기회"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "employ",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The new plant will create employment opportunities.",
+     "translation": "새 공장은 고용 기회를 창출할 것이다."
+    }
+   ]
+  },
+  {
+   "number": 13,
+   "word": "position",
+   "phonetic": "/pəˈzɪʃən/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "직책, 일자리",
+     "acceptedAnswers": [
+      "직위",
+      "자리",
+      "위치"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "fill a position",
+     "meaning": "자리를 채우다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "post",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The position requires three years of experience.",
+     "translation": "그 직책은 3년의 경력을 요구한다."
+    }
+   ]
+  },
+  {
+   "number": 14,
+   "word": "vacancy",
+   "phonetic": "/ˈveɪkənsi/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "공석, 결원",
+     "acceptedAnswers": [
+      "빈자리",
+      "빈 방"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "fill a vacancy",
+     "meaning": "공석을 채우다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "vacant",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "There is a vacancy in the sales department.",
+     "translation": "영업부에 공석이 하나 있다."
+    }
+   ]
+  },
+  {
+   "number": 15,
+   "word": "eligible",
+   "phonetic": "/ˈelɪdʒəbəl/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "adjective",
+     "meaning": "자격이 있는, ~할 수 있는",
+     "acceptedAnswers": [
+      "적격의",
+      "적격인",
+      "자격 있는"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "be eligible for",
+     "meaning": "~할 자격이 있다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "eligibility",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Full-time staff are eligible for the bonus.",
+     "translation": "정규 직원은 보너스를 받을 자격이 있다."
+    }
+   ]
+  },
+  {
+   "number": 16,
+   "word": "recruit",
+   "phonetic": "/rɪˈkruːt/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "모집하다, 채용하다",
+     "acceptedAnswers": [
+      "신입 사원을 모집하다"
+     ]
+    },
+    {
+     "partOfSpeech": "noun",
+     "meaning": "신입 사원",
+     "acceptedAnswers": [
+      "신병",
+      "신입"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "recruit new employees",
+     "meaning": "신입 직원을 모집하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "recruitment",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "We recruit graduates every spring.",
+     "translation": "우리는 매년 봄 졸업생을 모집한다."
+    }
+   ]
+  },
+  {
+   "number": 17,
+   "word": "interview",
+   "phonetic": "/ˈɪntərvjuː/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "면접",
+     "acceptedAnswers": [
+      "인터뷰",
+      "면담"
+     ]
+    },
+    {
+     "partOfSpeech": "verb",
+     "meaning": "면접을 보다",
+     "acceptedAnswers": [
+      "면접하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "job interview",
+     "meaning": "취업 면접"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "interviewer",
+     "type": "derivative"
+    },
+    {
+     "word": "interviewee",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The interview is scheduled for Monday.",
+     "translation": "면접은 월요일로 잡혀 있다."
+    }
+   ]
+  },
+  {
+   "number": 18,
+   "word": "salary",
+   "phonetic": "/ˈsæləri/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "급여, 봉급",
+     "acceptedAnswers": [
+      "월급",
+      "연봉"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "annual salary",
+     "meaning": "연봉"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "wage",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The salary will depend on experience.",
+     "translation": "급여는 경력에 따라 결정된다."
+    }
+   ]
+  },
+  {
+   "number": 19,
+   "word": "benefit",
+   "phonetic": "/ˈbenɪfɪt/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "혜택, 이익",
+     "acceptedAnswers": [
+      "수당",
+      "복리후생"
+     ]
+    },
+    {
+     "partOfSpeech": "verb",
+     "meaning": "이익을 얻다",
+     "acceptedAnswers": [
+      "혜택을 받다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "employee benefits",
+     "meaning": "직원 복리후생"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "beneficial",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The job offers excellent benefits.",
+     "translation": "그 일자리는 훌륭한 혜택을 제공한다."
+    }
+   ]
+  },
+  {
+   "number": 20,
+   "word": "experience",
+   "phonetic": "/ɪkˈspɪriəns/",
+   "day": 1,
+   "category": "인사 및 채용",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "경험, 경력",
+     "acceptedAnswers": []
+    },
+    {
+     "partOfSpeech": "verb",
+     "meaning": "경험하다",
+     "acceptedAnswers": [
+      "겪다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "previous experience",
+     "meaning": "이전 경력"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "experienced",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Previous experience in retail is preferred.",
+     "translation": "소매업 경력자를 우대한다."
+    }
+   ]
+  },
+  {
+   "number": 21,
+   "word": "submit",
+   "phonetic": "/səbˈmɪt/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "제출하다",
+     "acceptedAnswers": [
+      "내다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "submit a report",
+     "meaning": "보고서를 제출하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "submission",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Please submit the report by noon.",
+     "translation": "정오까지 보고서를 제출해 주세요."
+    }
+   ]
+  },
+  {
+   "number": 22,
+   "word": "deadline",
+   "phonetic": "/ˈdedlaɪn/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "마감일, 마감 기한",
+     "acceptedAnswers": [
+      "마감",
+      "기한"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "meet the deadline",
+     "meaning": "마감 기한을 맞추다"
+    }
+   ],
+   "relatedWords": [],
+   "examples": [
+    {
+     "sentence": "We worked overtime to meet the deadline.",
+     "translation": "우리는 마감 기한을 맞추기 위해 야근했다."
+    }
+   ]
+  },
+  {
+   "number": 23,
+   "word": "schedule",
+   "phonetic": "/ˈskedʒuːl/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "일정, 예정",
+     "acceptedAnswers": [
+      "스케줄",
+      "일정표"
+     ]
+    },
+    {
+     "partOfSpeech": "verb",
+     "meaning": "일정을 잡다, 예정하다",
+     "acceptedAnswers": []
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "ahead of schedule",
+     "meaning": "예정보다 앞서"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "reschedule",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The project was finished ahead of schedule.",
+     "translation": "그 프로젝트는 예정보다 일찍 끝났다."
+    }
+   ]
+  },
+  {
+   "number": 24,
+   "word": "postpone",
+   "phonetic": "/poʊstˈpoʊn/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "연기하다, 미루다",
+     "acceptedAnswers": []
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "postpone a meeting",
+     "meaning": "회의를 연기하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "delay",
+     "type": "synonym"
+    },
+    {
+     "word": "put off",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The meeting was postponed until Friday.",
+     "translation": "회의는 금요일로 연기되었다."
+    }
+   ]
+  },
+  {
+   "number": 25,
+   "word": "cancel",
+   "phonetic": "/ˈkænsəl/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "취소하다",
+     "acceptedAnswers": []
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "cancel an appointment",
+     "meaning": "약속을 취소하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "cancellation",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "She had to cancel her trip.",
+     "translation": "그녀는 여행을 취소해야 했다."
+    }
+   ]
+  },
+  {
+   "number": 26,
+   "word": "cancellation",
+   "phonetic": "/ˌkænsəˈleɪʃən/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "취소",
+     "acceptedAnswers": []
+    }
+   ],
+   "acceptedSpellings": [
+    "cancelation"
+   ],
+   "collocations": [
+    {
+     "phrase": "cancellation fee",
+     "meaning": "취소 수수료"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "cancel",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "A cancellation fee will be charged.",
+     "translation": "취소 수수료가 부과될 것이다."
+    }
+   ]
+  },
+  {
+   "number": 27,
+   "word": "colleague",
+   "phonetic": "/ˈkɑːliːɡ/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "동료",
+     "acceptedAnswers": [
+      "직장 동료"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "former colleague",
+     "meaning": "예전 동료"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "coworker",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "I had lunch with a colleague.",
+     "translation": "나는 동료와 점심을 먹었다."
+    }
+   ]
+  },
+  {
+   "number": 28,
+   "word": "supervisor",
+   "phonetic": "/ˈsuːpərvaɪzər/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "상사, 감독관",
+     "acceptedAnswers": [
+      "관리자",
+      "감독자"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "immediate supervisor",
+     "meaning": "직속 상사"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "supervise",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Report any problems to your supervisor.",
+     "translation": "문제가 있으면 상사에게 보고하세요."
+    }
+   ]
+  },
+  {
+   "number": 29,
+   "word": "department",
+   "phonetic": "/dɪˈpɑːrtmənt/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "부서",
+     "acceptedAnswers": [
+      "부",
+      "과"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "accounting department",
+     "meaning": "회계부"
+    }
+   ],
+   "relatedWords": [],
+   "examples": [
+    {
+     "sentence": "He works in the accounting department.",
+     "translation": "그는 회계부에서 일한다."
+    }
+   ]
+  },
+  {
+   "number": 30,
+   "word": "assign",
+   "phonetic": "/əˈsaɪn/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "배정하다, 할당하다",
+     "acceptedAnswers": [
+      "맡기다",
+      "배치하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "assign a task",
+     "meaning": "업무를 배정하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "assignment",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The manager assigned the task to Mr. Lee.",
+     "translation": "관리자는 그 업무를 이 씨에게 배정했다."
+    }
+   ]
+  },
+  {
+   "number": 31,
+   "word": "assignment",
+   "phonetic": "/əˈsaɪnmənt/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "과제, 업무, 배정",
+     "acceptedAnswers": [
+      "임무",
+      "할당"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "complete an assignment",
+     "meaning": "과제를 완수하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "assign",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Her first assignment was to update the website.",
+     "translation": "그녀의 첫 업무는 웹사이트를 업데이트하는 것이었다."
+    }
+   ]
+  },
+  {
+   "number": 32,
+   "word": "attach",
+   "phonetic": "/əˈtætʃ/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "첨부하다, 붙이다",
+     "acceptedAnswers": []
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "attach a file",
+     "meaning": "파일을 첨부하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "attachment",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Please attach your résumé to the e-mail.",
+     "translation": "이메일에 이력서를 첨부해 주세요."
+    }
+   ]
+  },
+  {
+   "number": 33,
+   "word": "attendance",
+   "phonetic": "/əˈtendəns/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "출석, 참석",
+     "acceptedAnswers": [
+      "참석률",
+      "출석률"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "attendance record",
+     "meaning": "출석 기록"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "attend",
+     "type": "derivative"
+    },
+    {
+     "word": "attendee",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Attendance at the workshop is mandatory.",
+     "translation": "워크숍 참석은 의무이다."
+    }
+   ]
+  },
+  {
+   "number": 34,
+   "word": "agenda",
+   "phonetic": "/əˈdʒendə/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "안건, 의제",
+     "acceptedAnswers": [
+      "회의 안건",
+      "의사일정"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "on the agenda",
+     "meaning": "안건에 올라 있는"
+    }
+   ],
+   "relatedWords": [],
+   "examples": [
+    {
+     "sentence": "The budget is the first item on the agenda.",
+     "translation": "예산이 첫 번째 안건이다."
+    }
+   ]
+  },
+  {
+   "number": 35,
+   "word": "memo",
+   "phonetic": "/ˈmemoʊ/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "회람, 메모",
+     "acceptedAnswers": [
+      "사내 메모",
+      "메모"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "send a memo",
+     "meaning": "회람을 보내다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "memorandum",
+     "type": "synonym"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The manager sent a memo to all staff.",
+     "translation": "관리자가 전 직원에게 회람을 보냈다."
+    }
+   ]
+  },
+  {
+   "number": 36,
+   "word": "organize",
+   "phonetic": "/ˈɔːrɡənaɪz/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "조직하다, 준비하다, 정리하다",
+     "acceptedAnswers": [
+      "기획하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [
+    "organise"
+   ],
+   "collocations": [
+    {
+     "phrase": "organize an event",
+     "meaning": "행사를 준비하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "organization",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "She organized the company picnic.",
+     "translation": "그녀가 회사 야유회를 준비했다."
+    }
+   ]
+  },
+  {
+   "number": 37,
+   "word": "reimburse",
+   "phonetic": "/ˌriːɪmˈbɜːrs/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "상환하다, 변제하다",
+     "acceptedAnswers": [
+      "환급하다",
+      "비용을 돌려주다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "reimburse travel expenses",
+     "meaning": "출장 경비를 상환하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "reimbursement",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The company will reimburse your travel expenses.",
+     "translation": "회사가 출장 경비를 상환해 줄 것이다."
+    }
+   ]
+  },
+  {
+   "number": 38,
+   "word": "expense",
+   "phonetic": "/ɪkˈspens/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "noun",
+     "meaning": "비용, 경비",
+     "acceptedAnswers": [
+      "지출"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "travel expenses",
+     "meaning": "출장 경비"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "expensive",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Keep all receipts for business expenses.",
+     "translation": "업무 경비 영수증을 모두 보관하세요."
+    }
+   ]
+  },
+  {
+   "number": 39,
+   "word": "approve",
+   "phonetic": "/əˈpruːv/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "승인하다",
+     "acceptedAnswers": [
+      "허가하다",
+      "찬성하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "approve a budget",
+     "meaning": "예산을 승인하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "approval",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "The board approved the new budget.",
+     "translation": "이사회가 새 예산을 승인했다."
+    }
+   ]
+  },
+  {
+   "number": 40,
+   "word": "revise",
+   "phonetic": "/rɪˈvaɪz/",
+   "day": 2,
+   "category": "사무 및 업무",
+   "meanings": [
+    {
+     "partOfSpeech": "verb",
+     "meaning": "수정하다, 개정하다",
+     "acceptedAnswers": [
+      "고치다",
+      "변경하다"
+     ]
+    }
+   ],
+   "acceptedSpellings": [],
+   "collocations": [
+    {
+     "phrase": "revise a draft",
+     "meaning": "초안을 수정하다"
+    }
+   ],
+   "relatedWords": [
+    {
+     "word": "revision",
+     "type": "derivative"
+    }
+   ],
+   "examples": [
+    {
+     "sentence": "Please revise the draft before Friday.",
+     "translation": "금요일 전에 초안을 수정해 주세요."
+    }
+   ]
+  }
+ ]
+}

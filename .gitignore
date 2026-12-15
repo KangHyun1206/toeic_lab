@@ -1,0 +1,35 @@
+# data (personal learning records)
+data/*.db
+data/*.db-*
+data/backups/
+data/vocabulary/*
+!data/vocabulary/sample/
+!data/vocabulary/README.md
+
+# python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.tmp/
+
+# node
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+frontend/e2e/.data/
+*.tsbuildinfo
+
+# env / secrets
+.env
+.env.*
+
+# os/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# tooling output
+.playwright-mcp/
